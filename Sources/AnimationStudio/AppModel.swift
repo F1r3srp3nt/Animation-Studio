@@ -129,9 +129,9 @@ final class ServerPanelModel: ObservableObject {
         let config = configuration
         guard config.agentBaseURL != nil else { state = .notConfigured; return }
         state = .checking
-        Task { [weak self] in
+        Task { @MainActor [weak self] in
             let result = await HCGServerProbe().check(config)
-            await MainActor.run { self?.state = result }
+            self?.state = result
         }
     }
 }

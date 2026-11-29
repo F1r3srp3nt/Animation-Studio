@@ -3,6 +3,7 @@ import Combine
 import HCGAnimationCore
 import HCGAnimationPackage
 import HCGAnimationPlayback
+import HCGAnimationRenderer
 import SwiftUI
 import UniformTypeIdentifiers
 
