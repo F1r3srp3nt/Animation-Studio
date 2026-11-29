@@ -1,0 +1,27 @@
+{
+  "schema": "hcg-app-packaging/1",
+  "description": "Packaging contract for the Animation Studio apps, following the HCG Server convention (hcg-app-packaging/1). scripts/build-apps.sh reads the same values and is the reference implementation.",
+  "apps": [
+    {
+      "product": "AnimationStudio",
+      "bundle": {
+        "fileName": "AnimationStudio.app",
+        "displayName": "Animation Studio ⭐",
+        "identifier": "com.hcg.animationstudio.app",
+        "infoPlist": "Packaging/AnimationStudio/Info.plist",
+        "minimumMacOS": "14.0"
+      }
+    },
+    {
+      "product": "AnimationPlayerSample",
+      "bundle": {
+        "fileName": "AnimationPlayerSample.app",
+        "displayName": "Animation Player (Sample)",
+        "identifier": "com.hcg.animationstudio.player-sample",
+        "infoPlist": "Packaging/AnimationPlayerSample/Info.plist",
+        "minimumMacOS": "14.0"
+      }
+    }
+  ],
+  "signing": "ad-hoc for local development only; not Developer ID signed, not notarized, not published"
+}
