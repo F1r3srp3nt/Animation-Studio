@@ -1,5 +1,12 @@
 # Animation Studio ⭐
 
+> **Read first — this is a parallel duplicate, frozen as a reference.** The established Animation Studio ⭐ lives in
+> [`F1r3srp3nt/animation-centre`](https://github.com/F1r3srp3nt/animation-centre), branch
+> `claude/animation-studio-center-macos` (`Apps/AnimationStudio`). It is verified on macOS and shares its package
+> format with Animation Center - macOS. This repository's `.hcganim` format is **incompatible** with that one, so do
+> not ship, install or register this build. The founder has not yet decided whether to archive it. See
+> [docs/HANDOFF-LOCAL-MAC.md](docs/HANDOFF-LOCAL-MAC.md).
+
 Animation Studio ⭐ is the native macOS app in the Hakmi Capital Group ecosystem for creating HCG animations. You build 3D scenes and transform animations in it, keep models, materials and media files in an asset library, and export versioned **animation packages**. Animation Center (macOS and iOS) and other HCG apps will play those packages with the same playback engine.
 
 > **Status:** development build `0.1.0` (first working milestone). The engine, the formats, and their tests build and pass on Linux. The macOS editor, the Metal renderer and the sample player are written but have **not yet been compiled or launched on a Mac**. See [docs/STATUS.md](docs/STATUS.md). Nothing is signed for distribution, published or uploaded to HCG Store.
